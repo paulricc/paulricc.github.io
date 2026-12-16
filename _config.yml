@@ -1,7 +1,7 @@
 title: Paolo Riccarand
 email: paul.riccarand@gmail.com
 description: >-
-  Data Scientist and AI Engineer based in Luxembourg, documenting my journey towards Machine Learning Engineering.
+  I build machine learning and GenAI systems.
 baseurl: ""
 url: "https://paulricc.github.io"
 github_username: paulricc
@@ -18,4 +18,3 @@ minima:
 header_pages:
   - about.markdown
   - projects.markdown
-  - learning.markdown

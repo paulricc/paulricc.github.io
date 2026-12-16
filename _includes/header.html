@@ -4,7 +4,6 @@
     <nav class="nav" aria-label="Main">
       <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
       <a href="{{ '/projects/' | relative_url }}"{% if page.url contains '/projects/' %} aria-current="page"{% endif %}>Projects</a>
-      <a href="{{ '/learning/' | relative_url }}"{% if page.url == '/learning/' %} aria-current="page"{% endif %}>Learning</a>
     </nav>
   </div>
 </header>
