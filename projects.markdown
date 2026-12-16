@@ -4,6 +4,23 @@ title: Projects
 permalink: /projects/
 ---
 
+### Generative Recommender with Semantic IDs
+*Python · PyTorch · Hugging Face · LLM Fine-Tuning · Recommender Systems · FastAPI · MLOps*
+
+Can a small language model recommend what to watch next by *writing* the item's
+identifier? Each film is given a short Semantic ID learned from its content, and the
+model is fine-tuned to generate the ID of the next one, with decoding constrained to
+items that exist. It is compared against strong baselines by ranking the whole
+catalogue, and an LLM-as-judge grades complete recommendation lists.
+
+Built as a production repository: typed configs, content-hashed pipeline stages, a
+FastAPI service with a fallback, Docker and GitHub Actions. The experiments are still
+running.
+
+*Write-up coming soon* ·
+[View on GitHub](https://github.com/paulricc/semrec){:target="_blank"}
+
+
 ### Stock Price Forecasting with Time Series Neural Networks
 *Python · PyTorch · LSTM · ARIMA · Time Series Analysis · MLOps*
 
