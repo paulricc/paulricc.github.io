@@ -16,4 +16,4 @@ and write up what worked and what did not.
 
 ---
 
-[View my CV](/assets/paolo_riccarand_cv.pdf){:target="_blank"}
+[View my CV](/assets/CV_Paolo_Riccarand.pdf){:target="_blank"}
