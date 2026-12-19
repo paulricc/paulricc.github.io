@@ -40,6 +40,7 @@ body {
 .wrap { max-width: 70rem; margin: 0 auto; padding: 0 1.5rem; }
 /* Text keeps a readable line length; only the top of the home page uses the full width. */
 .page, .home-top ~ .prose { max-width: 40rem; margin-inline: auto; }
+.page.page-wide { max-width: none; }
 
 a { color: inherit; text-decoration: none; }
 .prose a, .footer-inner a {
@@ -49,6 +50,7 @@ a { color: inherit; text-decoration: none; }
   text-decoration-thickness: 1px;
   transition: text-decoration-color 150ms ease, color 150ms ease;
 }
+.prose a.btn { text-decoration: none; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
 ::selection { background: var(--accent-soft); }
 
@@ -137,6 +139,28 @@ a { color: inherit; text-decoration: none; }
 .prose th, .prose td { text-align: left; padding: 0.6rem 0.9rem 0.6rem 0; border-bottom: 1px solid var(--border); white-space: nowrap; }
 .prose th { font-weight: 500; color: var(--muted); font-size: 0.8125rem; }
 
+/* Wide pages: About (two columns) and Projects (card grid) */
+.about-lede { font-size: 1.375rem; line-height: 1.55; letter-spacing: -0.01em; text-wrap: balance; margin: 0 0 1.75rem; }
+.split > div > .btn { margin-top: 0; }
+.split h2:first-child { margin-top: 0; }
+.cards { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
+.card { display: flex; flex-direction: column; justify-content: space-between; background: var(--surface); box-shadow: var(--shadow); border-radius: 16px; padding: 1.5rem; transition: box-shadow 180ms var(--ease-out); }
+.card h2 { margin: 0 0 0.4rem; font-size: 1.25rem; }
+.card p { margin: 0 0 1.1em; color: var(--muted); font-size: 1rem; line-height: 1.6; }
+.card em { display: block; margin-bottom: 0.9rem; }
+.card-links { display: flex; gap: 1.25rem; margin: 0.5rem 0 0 !important; font-size: 0.9375rem; }
+.card-links a { text-decoration: underline; text-decoration-color: var(--border); text-underline-offset: 3px; transition: text-decoration-color 150ms var(--ease-out); }
+.card-links .soon { color: var(--muted); }
+@media (min-width: 50rem) {
+  .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cards .card:first-child { grid-column: 1 / -1; }
+}
+@media (min-width: 60rem) {
+  .cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .cards .card:first-child { grid-column: auto; }
+  .split { display: grid; grid-template-columns: 5fr 6fr; gap: 4rem; align-items: start; }
+}
+
 /* Footer */
 .site-footer { margin-top: 5rem; border-top: 1px solid var(--border); padding: 1.75rem 0 3rem; color: var(--muted); font-size: 0.9375rem; }
 .footer-inner { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
@@ -150,6 +174,8 @@ a { color: inherit; text-decoration: none; }
   .prose a:hover, .footer-inner a:hover { text-decoration-color: currentColor; }
   .footer-inner a:hover { color: var(--text); }
   .brand:hover { opacity: 0.7; }
+  .card:hover { box-shadow: 0 0 0 1px var(--text); }
+  .card-links a:hover { text-decoration-color: currentColor; }
 }
 
 /* Entrance: short, staggered, never blocks interaction */

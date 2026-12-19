@@ -1,7 +1,9 @@
 ---
 layout: home
 ---
-I build AI and GenAI solutions that run in production, mostly in Python with LLMs and deep
-learning.
+I build AI systems that have to survive production: agentic workflows, RAG, and the
+evaluation that tells you whether they actually work. Python, PyTorch, FastAPI, and a
+lot of tests.
 
-This site collects my personal projects, with their code and what I found along the way.
+Outside work I stay close to the frontier: I build and test new ideas in LLMs, agents,
+evals and recommender systems, and publish the code.
