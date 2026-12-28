@@ -27,7 +27,8 @@ now; the 1,000 watched most often in the training data are next.
 A single movie is thin evidence. The model was trained on histories of up to 50, and with one
 title to go on it falls back on movies everybody has seen. The lists here are therefore
 re-ranked: from the model's 50 best candidates, I subtract half the log of each movie's view
-count from its score. The metrics in the repository are for the model without that step.
+count from its score. The metrics in the repository
+and the [write-up](/projects/semrec/) are for the model without that step.
 
 ## Data
 

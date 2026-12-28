@@ -18,7 +18,7 @@ constrained to items that exist. Compared against strong baselines on full-catal
 ranking, with an LLM-as-judge grading whole recommendation lists.
 </div>
 <p class="card-links"><a href="/projects/movie-demo/">Try it</a>
-<span class="soon">Write-up coming soon</span>
+<a href="/projects/semrec/">Read the write-up</a>
 <a href="https://github.com/paulricc/semrec" target="_blank" rel="noopener">GitHub</a></p>
 </article>
 
