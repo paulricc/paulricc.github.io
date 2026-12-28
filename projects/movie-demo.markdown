@@ -1,17 +1,17 @@
 ---
 layout: page
-title: "Three films to watch next"
+title: "Three movies to watch next"
 permalink: /projects/movie-demo/
 ---
 
-<p>Pick a film. My <a href="https://github.com/paulricc/semrec">generative recommender</a> reads its Semantic ID and writes the IDs of three others.</p>
+<p>Pick a movie. My <a href="https://github.com/paulricc/semrec">generative recommender</a> reads its Semantic ID and writes the IDs of three others.</p>
 
 <div class="demo" id="movie-demo" data-src="{{ '/assets/data/movie-suggestions.json' | relative_url }}">
-  <label for="movie-input">Film</label>
+  <label for="movie-input">Movie</label>
   <div class="demo-field">
     <input id="movie-input" type="text" role="combobox" autocomplete="off" spellcheck="false"
-           aria-expanded="false" aria-controls="movie-options" aria-autocomplete="list" placeholder="Loading films…" disabled>
-    <ul id="movie-options" role="listbox" aria-label="Films" hidden></ul>
+           aria-expanded="false" aria-controls="movie-options" aria-autocomplete="list" placeholder="Loading movies…" disabled>
+    <ul id="movie-options" role="listbox" aria-label="Movies" hidden></ul>
   </div>
   <p class="demo-examples" hidden>Or try</p>
   <div class="demo-results" aria-live="polite"></div>
@@ -21,12 +21,12 @@ permalink: /projects/movie-demo/
 ## Under the hood
 
 The model is SmolLM2-135M, fine-tuned on the histories of 2,000 MovieLens users. The answers
-were computed in advance, so the page only looks them up. It covers the 1,000 films watched
+were computed in advance, so the page only looks them up. It covers the 1,000 movies watched
 most often in the training data.
 
-A single film is thin evidence. The model was trained on histories of up to 50, and with one
-title to go on it falls back on films everybody has seen. The lists here are therefore
-re-ranked: from the model's 50 best candidates, I subtract half the log of each film's view
+A single movie is thin evidence. The model was trained on histories of up to 50, and with one
+title to go on it falls back on movies everybody has seen. The lists here are therefore
+re-ranked: from the model's 50 best candidates, I subtract half the log of each movie's view
 count from its score. The metrics in the repository are for the model without that step.
 
 ## Data

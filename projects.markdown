@@ -13,7 +13,7 @@ wide: true
 *Python · PyTorch · Hugging Face · LLM fine-tuning · FastAPI · MLOps*
 
 A small language model recommends what to watch next by writing the item's
-identifier. Each film gets a short Semantic ID learned from its content, and decoding is
+identifier. Each movie gets a short Semantic ID learned from its content, and decoding is
 constrained to items that exist. Compared against strong baselines on full-catalogue
 ranking, with an LLM-as-judge grading whole recommendation lists.
 </div>
