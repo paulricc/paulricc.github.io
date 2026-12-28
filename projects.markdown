@@ -17,7 +17,8 @@ identifier. Each film gets a short Semantic ID learned from its content, and dec
 constrained to items that exist. Compared against strong baselines on full-catalogue
 ranking, with an LLM-as-judge grading whole recommendation lists.
 </div>
-<p class="card-links"><span class="soon">Write-up coming soon</span>
+<p class="card-links"><a href="/projects/movie-demo/">Try it</a>
+<span class="soon">Write-up coming soon</span>
 <a href="https://github.com/paulricc/semrec" target="_blank" rel="noopener">GitHub</a></p>
 </article>
 
