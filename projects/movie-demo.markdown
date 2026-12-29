@@ -21,8 +21,8 @@ permalink: /projects/movie-demo/
 ## Under the hood
 
 The model is SmolLM2-135M, fine-tuned on the histories of 2,000 MovieLens users. The answers
-were computed in advance, so the page only looks them up. It covers 120 movies for
-now; the 1,000 watched most often in the training data are next.
+were computed in advance, so the page only looks them up. It covers the 1,000
+movies watched most often in the training data.
 
 A single movie is thin evidence. The model was trained on histories of up to 50, and with one
 title to go on it falls back on movies everybody has seen. The lists here are therefore

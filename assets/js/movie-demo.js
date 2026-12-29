@@ -59,7 +59,7 @@
       list.appendChild(li);
     });
     if (!shown.length) {
-      var none = el('li', 'demo-none', 'Not covered yet. More movies are coming soon.');
+      var none = el('li', 'demo-none', 'Not among the 1,000 movies covered here');
       none.setAttribute('role', 'option');
       none.setAttribute('aria-disabled', 'true');
       list.appendChild(none);
